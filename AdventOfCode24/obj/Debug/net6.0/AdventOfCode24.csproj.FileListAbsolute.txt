@@ -1,0 +1,12 @@
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/bin/Debug/net6.0/AdventOfCode24.deps.json
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/bin/Debug/net6.0/AdventOfCode24.dll
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/bin/Debug/net6.0/AdventOfCode24.pdb
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.csproj.AssemblyReference.cache
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.GeneratedMSBuildEditorConfig.editorconfig
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.AssemblyInfoInputs.cache
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.AssemblyInfo.cs
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.csproj.CoreCompileInputs.cache
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.dll
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/refint/AdventOfCode24.dll
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/AdventOfCode24.pdb
+/Users/adammcpherson/codebase/AdventOfCode24/AdventOfCode24/obj/Debug/net6.0/ref/AdventOfCode24.dll
