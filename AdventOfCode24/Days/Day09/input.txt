@@ -1,0 +1,1 @@
+# Placeholder for Day 09 real input - replace with actual puzzle input
